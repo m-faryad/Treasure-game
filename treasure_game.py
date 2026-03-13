@@ -13,8 +13,8 @@ trap = [random.randint(0,4), random.randint(0,4)]
 #Score System
 score = 0
 
-print("Welcome to Treasure Hunt!")
-print("Find the treasure and avoid the trap.")
+print("Welcome to the Treasure Hunt Adventure!")
+print("Try to find the treasure before hitting the trap.")
 print("Move using: up, down, left, right")
 
 
