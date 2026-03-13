@@ -33,6 +33,9 @@ while True:
     if player == treasure:
         print("You found the treasure!")
         break
-
+    
+    if player == trap:
+        print("You stepped on a trap! Game Over.")
+        break
 
 
