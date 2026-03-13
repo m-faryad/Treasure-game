@@ -30,4 +30,9 @@ while True:
     else:
         print("Invalid move")
 
+    if player == treasure:
+        print("You found the treasure!")
+        break
+
+
 
