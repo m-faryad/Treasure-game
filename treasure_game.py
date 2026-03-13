@@ -33,9 +33,14 @@ while True:
     if player == treasure:
         print("You found the treasure!")
         break
-    
+
     if player == trap:
         print("You stepped on a trap! Game Over.")
         break
+
+    if player[0] < 0 or player[0] >= grid_size or player[1] < 0 or player[1] >= grid_size:
+        print("You hit the wall!")
+        player = [0,0]
+        
 
 
