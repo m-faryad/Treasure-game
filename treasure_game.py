@@ -1,15 +1,22 @@
 import random
 
+#Grid Size
 grid_size = 5
 
+#player starting postion
 player = [0, 0]
 
+#Random treasure abd trap psotions
 treasure = [random.randint(0,4), random.randint(0,4)]
 trap = [random.randint(0,4), random.randint(0,4)]
+
+#Score System
+score = 0
 
 print("Welcome to Treasure Hunt!")
 print("Find the treasure and avoid the trap.")
 print("Move using: up, down, left, right")
+
 
 while True:
 
@@ -29,18 +36,31 @@ while True:
 
     else:
         print("Invalid move")
+        continue
 
+    #Increase Score
+    score += 1
+    print("Moves:", score)
+
+    # check wall 
+    if player[0] < 0 or player[0] >= grid_size or player[1] < 0 or player[1] >= grid_size:
+        print("You hit the wall! Returning to start")
+        player = [0,0]
+
+    # win condition
     if player == treasure:
         print("You found the treasure!")
+        print("Score", score)
         break
 
+    # lose condition
     if player == trap:
         print("You stepped on a trap! Game Over.")
+        print("Score", score)
         break
 
-    if player[0] < 0 or player[0] >= grid_size or player[1] < 0 or player[1] >= grid_size:
-        print("You hit the wall!")
-        player = [0,0]
+   
+
         
 
 
