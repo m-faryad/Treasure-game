@@ -6,6 +6,17 @@ player = [0,0]
 treasure = [random.randint(0,4), random.randint(0,4)]
 trap = [random.randint(0,4), random.randint(0,4)]
 
+# Player Movement
+def move(direction):
+    if direction == "up":
+        player[0] -= 1
+    elif direction == "down":
+        player[0] += 1
+    elif direction == "left":
+        player[1] -= 1
+    elif direction == "right":
+        player[1] += 1
+
 window = tk.TK()
 window.title("Treasure Hunt Game")
 window.geometry("300x300")
