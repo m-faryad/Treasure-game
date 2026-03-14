@@ -23,4 +23,9 @@ window.geometry("300x300")
 label = tk.Label(window, text="Find the treasure and avoid the trap")
 label.pack()
 
+tk.Button(window,text="Up",command=lambda:move("up")).pack()
+tk.Button(window,text="Down",command=lambda:move("down")).pack()
+tk.Button(window,text="Left",command=lambda:move("left")).pack()
+tk.Button(window,text="Right",command=lambda:move("right")).pack()
+
 window.mainloop()
