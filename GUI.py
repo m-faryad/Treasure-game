@@ -18,7 +18,14 @@ def move(direction):
         player[1] += 1
     
     score += 1
-    status_label.config(text=f"Moves: {score}")
+    label.config(text=f"Moves: {score}")
+
+    if player == treasure:
+        label.config(text="You found the treasure!")
+
+    if player == trap:
+        label.config(text="Game Over!")
+
 
 window = tk.TK()
 window.title("Treasure Hunt Game")
