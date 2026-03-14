@@ -1,3 +1,4 @@
+
 import random
 
 #Grid Size
@@ -17,6 +18,7 @@ print("Welcome to the Treasure Hunt Adventure!")
 print("Try to find the treasure before hitting the trap.")
 print("Move using: up, down, left, right")
 
+#function to update game
 
 while True:
 
