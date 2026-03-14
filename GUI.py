@@ -27,7 +27,7 @@ def move(direction):
         label.config(text="Game Over!")
 
 
-window = tk.TK()
+window =tk.Tk()
 window.title("Treasure Hunt Game")
 window.geometry("300x300")
 label = tk.Label(window, text="Find the treasure and avoid the trap")
