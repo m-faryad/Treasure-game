@@ -1,10 +1,12 @@
+# I acknowledge the use of ChatGPT (OpenAI) to help generate and improve
+# the code in this file for educational purposes.
 
 import random
 
 #Grid Size
 grid_size = 5
 
-#player starting postion
+#player starting position
 player = [0, 0]
 
 #Random treasure abd trap psotions
