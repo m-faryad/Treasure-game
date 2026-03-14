@@ -1,5 +1,4 @@
-# I acknowledge the use of ChatGPT (OpenAI) to help generate and improve
-# the code in this file for educational purposes.
+
 
 # I acknowledge the use of ChatGPT (OpenAI) to help generate and improve
 # the code in this file for educational purposes.
