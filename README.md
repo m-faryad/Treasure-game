@@ -1,6 +1,6 @@
-Treasure Hunt Game
+# Treasure Hunt Game
 
-# Short Discription
+## Short Discription
 
 Treasure Hunt is a simple Python game where the player moves on a 5×5 grid to find a hidden treasure while avoiding a hidden trap.  
 The game is built using Python and the Tkinter library to provide a graphical user interface (GUI).  
