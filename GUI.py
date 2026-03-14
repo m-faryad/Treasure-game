@@ -5,7 +5,7 @@ grid_size = 5
 player = [0,0]
 treasure = [random.randint(0,4), random.randint(0,4)]
 trap = [random.randint(0,4), random.randint(0,4)]
-
+score = 0
 # Player Movement
 def move(direction):
     if direction == "up":
@@ -16,6 +16,9 @@ def move(direction):
         player[1] -= 1
     elif direction == "right":
         player[1] += 1
+    
+    score += 1
+    status_label.config(text=f"Moves: {score}")
 
 window = tk.TK()
 window.title("Treasure Hunt Game")
